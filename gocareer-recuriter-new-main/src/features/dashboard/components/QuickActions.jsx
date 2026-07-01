@@ -11,14 +11,14 @@ import {
 import { useNavigate } from 'react-router-dom';
 
 const ACTIONS = [
-  { key: 'post-job', label: 'Post a job', desc: 'Create a new opening', icon: Plus, path: '/jobs', accent: '#7c3aed' },
-  { key: 'jobs', label: 'Manage jobs', desc: 'Active roles & pipelines', icon: Briefcase, path: '/jobs', accent: '#3b82f6' },
-  { key: 'candidates', label: 'Candidates', desc: 'Review applications', icon: Users, path: '/candidates', accent: '#10b981' },
-  { key: 'schedule', label: 'Schedule', desc: 'Interviews & meetings', icon: Calendar, path: '/schedule', accent: '#f59e0b' },
-  { key: 'offers', label: 'Offer letters', desc: 'Send & track offers', icon: FileText, path: '/offers', accent: '#ec4899' },
-  { key: 'kanban', label: 'Pipelines', desc: 'Customize stages', icon: Kanban, path: '/kanbans', accent: '#06b6d4' },
-  { key: 'messages', label: 'Messages', desc: 'Candidate conversations', icon: MessageSquare, path: '/messages', accent: '#8b5cf6' },
-  { key: 'verify', label: 'Verification', desc: 'Company KYC status', icon: ShieldCheck, path: '/verification', accent: '#64748b' },
+  { key: 'post-job', label: 'Post a job', desc: 'Create a new opening', icon: Plus, path: '/jobs', accent: '#F9691E' },
+  { key: 'jobs', label: 'Manage jobs', desc: 'Active roles & pipelines', icon: Briefcase, path: '/jobs', accent: '#F97316' },
+  { key: 'candidates', label: 'Candidates', desc: 'Review applications', icon: Users, path: '/candidates', accent: '#10B981' },
+  { key: 'schedule', label: 'Schedule', desc: 'Interviews & meetings', icon: Calendar, path: '/schedule', accent: '#FBBF24' },
+  { key: 'offers', label: 'Offer letters', desc: 'Send & track offers', icon: FileText, path: '/offers', accent: '#EF4444' },
+  { key: 'kanban', label: 'Pipelines', desc: 'Customize stages', icon: Kanban, path: '/kanbans', accent: '#F45D22' },
+  { key: 'messages', label: 'Messages', desc: 'Candidate conversations', icon: MessageSquare, path: '/messages', accent: '#F9691E' },
+  { key: 'verify', label: 'Verification', desc: 'Company KYC status', icon: ShieldCheck, path: '/verification', accent: '#8A8F9C' },
 ];
 
 export default function QuickActions({ showVerification = false, cols = 'repeat(4, minmax(0, 1fr))' }) {
@@ -56,8 +56,8 @@ export default function QuickActions({ showVerification = false, cols = 'repeat(
           >
             <Icon size={18} />
           </span>
-          <span style={{ fontSize: 14, fontWeight: 600, color: 'var(--text-primary)' }}>{label}</span>
-          <span style={{ fontSize: 12, color: 'var(--text-secondary)', lineHeight: 1.4 }}>{desc}</span>
+          <span style={{ fontSize: 14, fontWeight: 600, color: '#1A1D29' }}>{label}</span>
+          <span style={{ fontSize: 12, color: '#8A8F9C', lineHeight: 1.4 }}>{desc}</span>
         </button>
       ))}
     </div>

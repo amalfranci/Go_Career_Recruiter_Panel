@@ -2,9 +2,9 @@ import { Briefcase, GraduationCap, UserCog } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 
 const TYPES = [
-  { key: 'job', label: 'Jobs', icon: Briefcase, color: '#3b82f6', bg: 'rgba(59,130,246,0.12)' },
-  { key: 'internship', label: 'Internships', icon: GraduationCap, color: '#10b981', bg: 'rgba(16,185,129,0.12)' },
-  { key: 'consultant', label: 'Consulting', icon: UserCog, color: '#f59e0b', bg: 'rgba(245,158,11,0.12)' },
+  { key: 'job', label: 'Jobs', icon: Briefcase, color: '#F9691E', bg: 'rgba(249,105,30,0.12)' },
+  { key: 'internship', label: 'Internships', icon: GraduationCap, color: '#10B981', bg: 'rgba(16,185,129,0.12)' },
+  { key: 'consultant', label: 'Consulting', icon: UserCog, color: '#FBBF24', bg: 'rgba(251,191,36,0.12)' },
 ];
 
 export default function JobsPostedByType({ jobsPosted = {}, cols = 'repeat(3, minmax(0, 1fr))' }) {
@@ -15,8 +15,8 @@ export default function JobsPostedByType({ jobsPosted = {}, cols = 'repeat(3, mi
     <section className="dash-enter dash-enter-delay-3">
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8, marginBottom: 12 }}>
         <div>
-          <div style={{ fontSize: 15, fontWeight: 700, color: 'var(--text-primary)' }}>Posted roles by type</div>
-          <div style={{ fontSize: 12, color: 'var(--text-secondary)', marginTop: 4 }}>
+          <div style={{ fontSize: 15, fontWeight: 700, color: '#1A1D29' }}>Posted roles by type</div>
+          <div style={{ fontSize: 12, color: '#8A8F9C', marginTop: 4 }}>
             {total} published {total === 1 ? 'job' : 'jobs'} live on GoCareer
           </div>
         </div>
@@ -24,9 +24,9 @@ export default function JobsPostedByType({ jobsPosted = {}, cols = 'repeat(3, mi
           type="button"
           onClick={() => navigate('/jobs')}
           style={{
-            fontSize: 12,
+            fontSize: 13,
             fontWeight: 600,
-            color: 'var(--accent-purple-light)',
+            color: '#F9691E',
             background: 'none',
             border: 'none',
             cursor: 'pointer',
@@ -59,10 +59,10 @@ export default function JobsPostedByType({ jobsPosted = {}, cols = 'repeat(3, mi
             >
               <Icon size={22} />
             </span>
-            <span style={{ fontSize: 28, fontWeight: 800, color: 'var(--text-primary)', lineHeight: 1 }}>
+            <span style={{ fontSize: 28, fontWeight: 800, color: '#1A1D29', lineHeight: 1 }}>
               {jobsPosted[key] ?? 0}
             </span>
-            <span style={{ fontSize: 13, fontWeight: 600, color: 'var(--text-secondary)' }}>{label}</span>
+            <span style={{ fontSize: 13, fontWeight: 600, color: '#8A8F9C' }}>{label}</span>
           </button>
         ))}
       </div>

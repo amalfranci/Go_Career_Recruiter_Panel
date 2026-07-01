@@ -3,8 +3,8 @@ export default function StatsCard({
   value,
   label,
   badge,
-  badgeColor = '#10b981',
-  accent = 'linear-gradient(90deg, #7c3aed, #3b82f6)',
+  badgeColor = '#10B981',
+  accent = 'linear-gradient(90deg, #F9691E, #F97316)',
   sublabel,
   onClick,
 }) {
@@ -45,24 +45,24 @@ export default function StatsCard({
             width: 44,
             height: 44,
             borderRadius: 14,
-            background: 'rgba(124, 58, 237, 0.1)',
-            border: '1px solid rgba(124, 58, 237, 0.2)',
+            background: 'rgba(249, 105, 30, 0.1)',
+            border: '1px solid rgba(249, 105, 30, 0.2)',
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
-            color: 'var(--accent-purple-light)',
+            color: '#F9691E',
             marginBottom: 14,
           }}
         >
           <Icon size={22} strokeWidth={2} />
         </span>
       )}
-      <div style={{ fontSize: 'clamp(28px, 6vw, 36px)', fontWeight: 800, color: 'var(--text-primary)', lineHeight: 1, letterSpacing: '-0.02em' }}>
+      <div style={{ fontSize: 'clamp(28px, 6vw, 36px)', fontWeight: 800, color: '#1A1D29', lineHeight: 1, letterSpacing: '-0.02em' }}>
         {value}
       </div>
-      <div style={{ fontSize: 14, fontWeight: 600, color: 'var(--text-primary)', marginTop: 8 }}>{label}</div>
+      <div style={{ fontSize: 14, fontWeight: 600, color: '#1A1D29', marginTop: 8 }}>{label}</div>
       {sublabel && (
-        <div style={{ fontSize: 12, color: 'var(--text-muted)', marginTop: 4 }}>{sublabel}</div>
+        <div style={{ fontSize: 12, color: '#9CA3AF', marginTop: 4 }}>{sublabel}</div>
       )}
     </Wrapper>
   );

@@ -17,7 +17,7 @@ export default function MainLayout() {
           height: '100dvh',
           maxHeight: '100dvh',
           overflow: 'hidden',
-          background: 'var(--bg-primary)',
+          background: 'linear-gradient(135deg, #FFB27A 0%, #F45D22 100%)',
           minWidth: 0,
         }}
       >

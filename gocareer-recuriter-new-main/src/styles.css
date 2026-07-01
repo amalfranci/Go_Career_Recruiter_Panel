@@ -58,26 +58,26 @@
   --color-sidebar-ring: var(--sidebar-ring);
 }
 
-/* Paycify shell tokens (recruter_new_design) */
+/* Focotech Dashboard Design System */
 :root {
   color-scheme: light;
-  --shell-bg: #f4f2fa;
+  --shell-bg: linear-gradient(135deg, #FFB27A 0%, #F45D22 100%);
   --sidebar-bg: #ffffff;
-  --header-bg: rgba(255, 255, 255, 0.92);
+  --header-bg: rgba(255, 255, 255, 0.95);
   --surface-card: #ffffff;
-  --surface-muted: #f8f6fc;
-  --border-subtle: rgba(91, 33, 182, 0.08);
-  --text-primary: #1e1033;
-  --text-secondary: #5b4b7a;
-  --text-muted: #7c6b9a;
-  --accent: #8b5cf6;
-  --accent-hover: #a855f7;
-  --accent-active: #c084fc;
-  --accent-soft: #c4b5fd;
-  --accent-deep: #5b21b6;
-  --accent-ring: rgba(139, 92, 246, 0.28);
-  --nav-active-bg: rgba(139, 92, 246, 0.1);
-  --accent-glow: rgba(168, 85, 247, 0.35);
+  --surface-muted: #FFF8F1;
+  --border-subtle: rgba(0, 0, 0, 0.06);
+  --text-primary: #1A1D29;
+  --text-secondary: #8A8F9C;
+  --text-muted: #9CA3AF;
+  --accent: #F9691E;
+  --accent-hover: #F97316;
+  --accent-active: #FF6A2B;
+  --accent-soft: #FFB27A;
+  --accent-deep: #F45D22;
+  --accent-ring: rgba(249, 105, 30, 0.28);
+  --nav-active-bg: rgba(249, 105, 30, 0.1);
+  --accent-glow: rgba(249, 105, 30, 0.2);
 
   --radius: 0.875rem;
   --background: var(--shell-bg);
@@ -86,27 +86,27 @@
   --card-foreground: var(--text-primary);
   --popover: rgba(255, 255, 255, 0.96);
   --popover-foreground: var(--text-primary);
-  --primary: #8b5cf6;
+  --primary: #F9691E;
   --primary-foreground: #ffffff;
   --secondary: var(--surface-muted);
   --secondary-foreground: var(--text-secondary);
   --muted: var(--surface-muted);
   --muted-foreground: var(--text-muted);
   --accent-foreground: var(--text-primary);
-  --destructive: #ef4444;
+  --destructive: #EF4444;
   --destructive-foreground: #ffffff;
-  --success: #10b981;
+  --success: #10B981;
   --success-foreground: #ffffff;
-  --warning: #f59e0b;
-  --warning-foreground: #1e1033;
+  --warning: #FBBF24;
+  --warning-foreground: #1A1D29;
   --border: var(--border-subtle);
   --input: rgba(91, 33, 182, 0.06);
   --ring: var(--accent-ring);
-  --chart-1: #8b5cf6;
-  --chart-2: #a855f7;
-  --chart-3: #c084fc;
-  --chart-4: #5b21b6;
-  --chart-5: #7c6b9a;
+  --chart-1: #F9691E;
+  --chart-2: #F97316;
+  --chart-3: #FF6A2B;
+  --chart-4: #F45D22;
+  --chart-5: #8A8F9C;
   --sidebar: var(--sidebar-bg);
   --sidebar-foreground: var(--text-primary);
   --sidebar-primary: var(--primary);
@@ -115,8 +115,8 @@
   --sidebar-accent-foreground: var(--text-primary);
   --sidebar-border: var(--border-subtle);
   --sidebar-ring: var(--accent-ring);
-  --shadow-soft: 0 1px 2px rgba(91, 33, 182, 0.06), 0 12px 40px rgba(91, 33, 182, 0.08);
-  --shadow-glow: 0 0 0 1px rgba(255, 255, 255, 0.65) inset, 0 8px 32px rgba(139, 92, 246, 0.12);
+  --shadow-soft: 0 2px 8px rgba(0, 0, 0, 0.06), 0 8px 24px rgba(0, 0, 0, 0.08);
+  --shadow-glow: 0 0 0 1px rgba(255, 255, 255, 0.65) inset, 0 8px 32px rgba(249, 105, 30, 0.12);
   --glow-accent: rgba(168, 85, 247, 0.35);
 
   --bg-primary: var(--shell-bg);
@@ -129,7 +129,7 @@
   --border-light: var(--border-subtle);
   --divider: var(--border-subtle);
   --accent-purple: var(--primary);
-  --accent-purple-light: var(--accent-soft);
+  --accent-purple-light: var(--text-secondary);
   --accent-blue: var(--primary);
   --error: var(--destructive);
   --info: var(--primary);
@@ -259,12 +259,13 @@
     -webkit-text-size-adjust: 100%;
     text-size-adjust: 100%;
     overflow-x: hidden;
+    background: #F5F3EF;
   }
 
   body {
     margin: 0;
     font-family: var(--font-sans);
-    background-color: var(--shell-bg);
+    background: linear-gradient(135deg, #FFB27A 0%, #F45D22 100%);
     color: var(--text-primary);
     font-size: 15px;
     line-height: 1.6;
