@@ -1,0 +1,169 @@
+@keyframes dash-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes dash-shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+@keyframes dash-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes dash-pulse-soft {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.65;
+  }
+}
+
+.dash-page {
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+.dash-enter {
+  animation: dash-fade-up 0.45s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+}
+
+.dash-enter-delay-1 {
+  animation-delay: 0.05s;
+}
+.dash-enter-delay-2 {
+  animation-delay: 0.1s;
+}
+.dash-enter-delay-3 {
+  animation-delay: 0.15s;
+}
+.dash-enter-delay-4 {
+  animation-delay: 0.2s;
+}
+
+.dash-skeleton {
+  background: linear-gradient(90deg, var(--bg-secondary) 0%, var(--bg-card) 50%, var(--bg-secondary) 100%);
+  background-size: 200% 100%;
+  animation: dash-shimmer 1.5s ease-in-out infinite;
+  border-radius: 12px;
+}
+
+.dash-hero {
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+  padding: clamp(20px, 4vw, 28px) clamp(20px, 4vw, 32px);
+  background: linear-gradient(135deg, rgba(124, 58, 237, 0.18) 0%, rgba(59, 130, 246, 0.1) 45%, rgba(16, 185, 129, 0.08) 100%);
+  border: 1px solid rgba(124, 58, 237, 0.22);
+  box-shadow: 0 20px 50px rgba(124, 58, 237, 0.08);
+}
+
+.dash-hero::before {
+  content: '';
+  position: absolute;
+  top: -40%;
+  right: -10%;
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(124, 58, 237, 0.25) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.dash-stat-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 18px;
+  padding: clamp(16px, 3vw, 22px);
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  min-width: 0;
+}
+
+.dash-stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 32px rgba(15, 23, 42, 0.08);
+  border-color: rgba(124, 58, 237, 0.25);
+}
+
+.dash-stat-card::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--dash-accent, linear-gradient(90deg, #7c3aed, #3b82f6));
+  opacity: 0.85;
+}
+
+.dash-quick-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 16px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.2s ease;
+  min-width: 0;
+}
+
+.dash-quick-card:hover {
+  border-color: rgba(124, 58, 237, 0.35);
+  background: rgba(124, 58, 237, 0.06);
+  transform: translateY(-2px);
+}
+
+.dash-pipeline-bar {
+  height: 8px;
+  border-radius: 99px;
+  background: var(--bg-secondary);
+  overflow: hidden;
+  margin-top: 10px;
+}
+
+.dash-pipeline-bar-fill {
+  height: 100%;
+  border-radius: 99px;
+  transition: width 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.dash-applicant-row {
+  transition: background 0.15s ease;
+  border-radius: 12px;
+  margin: 0 -8px;
+  padding-left: 8px !important;
+  padding-right: 8px !important;
+  cursor: pointer;
+}
+
+.dash-applicant-row:hover {
+  background: rgba(124, 58, 237, 0.06);
+}
+
+.dash-live-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #10b981;
+  animation: dash-pulse-soft 2s ease-in-out infinite;
+}

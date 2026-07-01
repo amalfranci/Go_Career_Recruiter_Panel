@@ -1,0 +1,85 @@
+.timezone-select__control {
+  min-height: 42px !important;
+  border-radius: 10px !important;
+  border: 1px solid rgba(91, 33, 182, 0.18) !important;
+  background: #ffffff !important;
+  box-shadow: none !important;
+}
+
+.timezone-select__control--is-focused {
+  border-color: #8b5cf6 !important;
+  box-shadow: 0 0 0 2px rgba(139, 92, 246, 0.2) !important;
+}
+
+.timezone-select__value-container {
+  padding: 4px 10px !important;
+}
+
+.timezone-select__single-value,
+.timezone-select__input-container {
+  color: #1e1033 !important;
+  font-size: 14px !important;
+}
+
+.timezone-select__placeholder {
+  color: #7c6b9a !important;
+  font-size: 14px !important;
+}
+
+.timezone-select__indicator-separator {
+  background: rgba(91, 33, 182, 0.12) !important;
+}
+
+.timezone-select__dropdown-indicator {
+  color: #7c6b9a !important;
+}
+
+.timezone-select__menu-portal {
+  z-index: 10050 !important;
+}
+
+.timezone-select__menu {
+  border-radius: 10px !important;
+  border: 1px solid rgba(91, 33, 182, 0.12) !important;
+  background: #ffffff !important;
+  box-shadow: 0 12px 40px rgba(91, 33, 182, 0.15) !important;
+  overflow: hidden;
+}
+
+.timezone-select__menu-list {
+  max-height: 280px !important;
+  padding: 4px !important;
+}
+
+.timezone-select__group-heading {
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.06em !important;
+  text-transform: uppercase !important;
+  color: #7c6b9a !important;
+  padding: 8px 12px 4px !important;
+  margin: 0 !important;
+}
+
+.timezone-select__option {
+  font-size: 13px !important;
+  color: #1e1033 !important;
+  border-radius: 6px !important;
+  cursor: pointer !important;
+  padding: 10px 12px !important;
+}
+
+.timezone-select__option--is-focused {
+  background: rgba(139, 92, 246, 0.1) !important;
+}
+
+.timezone-select__option--is-selected {
+  background: #8b5cf6 !important;
+  color: #ffffff !important;
+}
+
+.timezone-select__no-options-message {
+  color: #7c6b9a !important;
+  font-size: 13px !important;
+  padding: 12px !important;
+}

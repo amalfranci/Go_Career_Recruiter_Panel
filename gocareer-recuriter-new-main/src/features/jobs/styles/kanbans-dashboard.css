@@ -1,0 +1,76 @@
+.kanbans-page {
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+.kanbans-card-enter {
+  animation: kanbans-fade-in 0.4s cubic-bezier(0.4, 0, 0.2, 1) backwards;
+}
+
+@keyframes kanbans-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.kanbans-pipeline-card {
+  transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1),
+    box-shadow 0.2s cubic-bezier(0.4, 0, 0.2, 1),
+    border-color 0.2s ease;
+}
+
+.kanbans-pipeline-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-lg);
+}
+
+.kanbans-pipeline-card--focused {
+  border-color: var(--accent-purple) !important;
+  box-shadow: 0 0 0 4px rgba(124, 58, 237, 0.18), var(--shadow-md) !important;
+}
+
+.kanbans-search:focus-within {
+  border-color: rgba(124, 58, 237, 0.45) !important;
+  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.12) !important;
+}
+
+.kanbans-stage-dot {
+  flex-shrink: 0;
+  transition: transform 0.15s ease;
+}
+
+.kanbans-pipeline-card:hover .kanbans-stage-dot {
+  transform: scale(1.05);
+}
+
+.kanbans-btn-primary:hover {
+  filter: brightness(1.06);
+}
+
+.kanbans-btn-ghost:hover {
+  background: var(--bg-card-hover) !important;
+  border-color: var(--border-light) !important;
+}
+
+.kanbans-btn-danger:hover {
+  background: rgba(239, 68, 68, 0.14) !important;
+}
+
+.kanbans-skeleton-shimmer {
+  background: linear-gradient(90deg, #f1f5f9 0%, #e2e8f0 50%, #f1f5f9 100%);
+  background-size: 200% 100%;
+  animation: kanbans-shimmer 1.4s ease-in-out infinite;
+}
+
+@keyframes kanbans-shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
